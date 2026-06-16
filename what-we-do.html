@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What We Do – Mindset to Market Uganda</title>
+
+  <meta name="description" content="Discover how Mindset to Market Uganda transforms mindset, builds digital skills, and turns ideas into market-ready solutions.">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  <script>
+  const reveals = document.querySelectorAll(".reveal");
+
+  function revealOnScroll() {
+    reveals.forEach(section => {
+      const windowHeight = window.innerHeight;
+      const sectionTop = section.getBoundingClientRect().top;
+      const revealPoint = 120;
+
+      if (sectionTop < windowHeight - revealPoint) {
+        section.classList.add("active");
+      }
+    });
+  }
+
+  window.addEventListener("scroll", revealOnScroll);
+  revealOnScroll();
+</script>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <nav>
+    <h1>Mindset to Market Uganda</h1>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+    <ul id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="what-we-do.html">What We Do</a></li>
+      <li><a href="index.html#involved">Get Involved</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="programs.html">Programs</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h2>What We Do</h2>
+  <p><strong>From Mindset to Market</strong></p>
+  <p>We transform how people think, build skills, and turn ideas into real-world value.</p>
+</section>
+
+<!-- CONTENT -->
+<section class="approach">
+  <div class="cards">
+
+    <div class="card">
+      <h4><i class="fas fa-brain"></i> Mindset Shift</h4>
+      <p>
+        We inspire critical thinking, confidence, and creativity.  
+        Our programs help young people move from consuming digital tools to creating meaningful solutions.
+      </p>
+    </div>
+
+    <div class="card">
+      <h4><i class="fas fa-laptop-code"></i> Digital Skills</h4>
+      <p>
+        We teach practical, hands-on digital skills including web development, app creation,
+        digital productivity, and entrepreneurship — skills that can be applied immediately.
+      </p>
+    </div>
+
+    <div class="card">
+      <h4><i class="fas fa-lightbulb"></i> Market Action</h4>
+      <p>
+        We support real projects and collaboration, helping participants launch initiatives,
+        connect with opportunities, and turn ideas into market-ready solutions.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="involved">
+  <h3>Get Involved</h3>
+  <p>
+    Whether you are a student, innovator, or community builder,
+    there is a place for you in Mindset to Market Uganda.
+  </p>
+  <a href="index.html#involved" class="btn">Join the Movement</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Mindset to Market Uganda. All rights reserved.</p>
+</footer>
+
+<!-- MOBILE MENU SCRIPT -->
+<script>
+  const toggle = document.getElementById("menu-toggle");
+  const links = document.getElementById("nav-links");
+
+  toggle.addEventListener("click", () => {
+    links.classList.toggle("show");
+  });
+</script>
+
+</body>
+</html>
